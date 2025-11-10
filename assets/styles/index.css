@@ -24,11 +24,15 @@ main{
 
 #big-box{
     display: grid;
-    grid-template-columns: repeat(5, 100px);
+    padding: 20px;
+    grid-template-columns: repeat(5, 112px);
     grid-gap: 10px;
-    justify-content: center;
+    grid-auto-rows: 140px;
+    justify-content: end;
+    align-content: end;
+    grid-auto-flow: dense;
     border: 2px solid #ccc;
-    background-color: #000000;
+    background-color: #0f0e0e;
     width: 600px;
     height: 600px;
 }
@@ -67,8 +71,8 @@ select{
 }
 
 .shape {
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     margin: 10px;
 }
 

@@ -9,7 +9,7 @@
         <link rel="icon" href="./assets/media/favicon.webp" type="image/x-icon">
         <title>Grid</title>
         <link rel="stylesheet" href="./assets/styles/index.css" media="all">
-        <script src="./assets/scripts/app.js"></script>
+        <script src="./assets/scripts/app.js" defer></script>
         <!--Links to font awesome, Google fonts, etc-->
     </head>
     <body>
@@ -30,11 +30,14 @@
                         <option value="#90f">Purple</option>
                     </select>
                     
-                    <button class="btn">Create</button>
+                    <button class="btn" id="btn">Create</button>
                 </div>
                 <section id="big-box">
                 </section>
             </main>
+            <noscript>
+                <p>This page requires a Javascript-enabled browser</p> 
+            </noscript>
         </div>
     </body>
 </html>  
