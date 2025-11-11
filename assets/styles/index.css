@@ -22,23 +22,23 @@ main{
     align-items: center;
 }
 
-#big-box{
+#big-box {
     display: grid;
-    padding: 20px;
-    grid-template-columns: repeat(5, 112px);
-    grid-gap: 10px;
-    grid-auto-rows: 140px;
+    padding: 25px;
+    grid-template-columns: repeat(5, 107px);
+    grid-gap: 20px;
+    grid-auto-rows: 132px;
     justify-content: end;
     align-content: end;
-    grid-auto-flow: dense;
     border: 2px solid #ccc;
     background-color: #0f0e0e;
     width: 600px;
     height: 600px;
-}
+}   
 
 h2{
     text-align: center;
+    margin-top: 20px;
     margin-bottom: 20px;
 }
 
@@ -70,15 +70,50 @@ select{
     height: 30px;
 }
 
-.shape {
+.square {
     width: 120px;
     height: 120px;
-    margin: 10px;
+    border-radius: 10px;
 }
 
 .circle {
     border-radius: 50%;
 }
 
+.blue{
+    color: #09f;
+}
+
+.green{
+    color: #9f0;
+}
+
+.orange{
+    color: #f90
+}
+
+.pink{
+    color: #f09;
+}
+
+.purple{
+    color: #90f;
+}
+
+#blockInfo, #message{
+    text-align: center;
+    margin: 20px;
+    font-size: 30px;
+    background-color: #ccc;
+    border: none;
+}
+
+#blockInfo{
+    color: #09f;;
+}
+
+#message{
+    color: #ff0000;
+}
 
 
